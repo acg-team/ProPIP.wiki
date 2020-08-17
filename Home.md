@@ -1,1 +1,1 @@
-Welcome to the ProPIP wiki!
+Home page
