@@ -1,4 +1,4 @@
-[Back](./Index.md) | [Home](https://github.com/acg-team/ProPIP/wiki/ProPIP:-Progressive-Multiple-Sequence-Alignment-with-Poisson-Indel-Process)
+[Back](./Index.md) | [Home](https://github.com/acg-team/ProPIP/blob/master/ProPIP.wiki/ProPIP-Progressive-Multiple-Sequence-Alignment-with-Poisson-Indel-Process.md)
 
 ---
 # Updating ProPIP executable
@@ -23,7 +23,7 @@ cmake -- -DCMAKE_BUILD_TYPE=Release CMakeLists.txt; sudo make install;
 ```
 #!bash
 
-cd /source/folder/castor
+cd /source/folder/ProPIP
 git checkout <branch>
 git pull
 cmake -- -DCMAKE_BUILD_TYPE=Release CMakeLists.txt; make;
