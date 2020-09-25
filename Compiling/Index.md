@@ -1,4 +1,4 @@
-[Back](./Index.md) | [Home](https://github.com/acg-team/ProPIP/wiki/ProPIP:-Progressive-Multiple-Sequence-Alignment-with-Poisson-Indel-Process)
+[Home](https://github.com/acg-team/ProPIP/blob/master/ProPIP.wiki/ProPIP-Progressive-Multiple-Sequence-Alignment-with-Poisson-Indel-Process.md)
 
 ---
 # Dependencies, Compilation, Install
@@ -21,15 +21,12 @@
 [More infos here](Compilers_info.md)
 
 
-You can try to compile the project with other compilers or compilers' versions, however you are *completely* on your own.
-
-
 ### Supported linkers
 
 - ld64-351.8 provieded with Apple LLVM version 9.1.0 (clang-902.0.39.1)
 
 
-You can try to compile the project with other dynamic linkers or dynamic linkers' versions, however you are *completely* on your own.
+The project can also be compiled with other dynamic linkers or dynamic linker versions but unfortunately at the moment we cannot guarantee that problems will not be encountered.
 
 
 ### Libraries (dependencies)
